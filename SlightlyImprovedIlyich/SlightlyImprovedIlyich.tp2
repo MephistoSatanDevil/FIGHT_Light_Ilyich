@@ -1573,6 +1573,9 @@ LANGUAGE ~Cesky~
 LANGUAGE ~English~
          ~english~
          ~SlightlyImprovedIlyich/english/setup.tra~
+LANGUAGE ~Chinese (Simplified)~
+         ~schinese~
+         ~SlightlyImprovedIlyich/schinese/setup.tra~
 LANGUAGE ~Francais pour oBG2 (thanks to Lothringen (of the d'Oghmatiques))~
          ~french~
          ~SlightlyImprovedIlyich/french/setup.tra~
